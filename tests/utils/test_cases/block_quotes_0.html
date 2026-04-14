@@ -1,0 +1,86 @@
+<div class="conversation">
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you generate some texts with normal texts mixed with markdown block quotes?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Sure, here's an example of a text with normal text and markdown block quotes:</p><blockquote><p>Markdown is a lightweight markup language that allows you to easily format text with simple syntax. It's widely used for creating documents, web pages, and even books.</p><p>With Markdown, you can use symbols like asterisks and hashes to create headings, bold and italic text, and lists. You can also add links, images, and even code snippets with ease.</p><blockquote><p>Block quotes are another useful feature of Markdown. They allow you to quote text from another source, such as an article or book, and make it stand out from the rest of your text. To create a block quote, simply add a ">" symbol at the beginning of each line you want to quote.</p><p>Block quotes can also be nested, so you can quote text within a quote. This can be useful for citing multiple sources or adding commentary to a quote.</p></blockquote><p>Overall, Markdown is a versatile and easy-to-use markup language that can save you a lot of time and effort when creating documents and web content.</p></blockquote>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you put block quotes between normal texts?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Yes, you can definitely use block quotes between normal text. Here's an example:</p><p>If you're interested in learning more about programming languages, there are many great resources available online. One of the best places to start is with an introductory course or tutorial.</p><blockquote><p>"Learning to program is like learning a new language; it takes time and practice to become fluent." - Bill Gates</p></blockquote><p>It's important to choose a programming language that suits your goals and interests. Some popular languages include Python, JavaScript, and Java. Each language has its own strengths and weaknesses, and is used for different types of projects.</p><blockquote><p>"I think the best way to learn programming is by writing code." - John Carmack</p></blockquote><p>To become proficient in a programming language, it's important to practice regularly and work on projects that interest you. Don't be afraid to make mistakes and learn from them.</p><blockquote><p>"The only way to do great work is to love what you do." - Steve Jobs</p></blockquote><p>With dedication and perseverance, you can become a skilled programmer and open up new career opportunities.</p>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you put block quotes within an unordered list?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Yes, you can definitely use block quotes within an unordered list. Here's an example:</p><ul><li>Programming languages<ul><li>Python</li><li>JavaScript</li><li>Java<blockquote><p>"Java is a high-level programming language originally developed by Sun Microsystems and released in 1995." - Oracle</p></blockquote></li><li>C++<blockquote><p>"C++ is a powerful programming language that is widely used for creating high-performance applications and games." - Bjarne Stroustrup</p></blockquote></li></ul></li></ul><p>When learning a programming language, it's important to choose one that suits your goals and interests. Python and JavaScript are popular for web development, while Java and C++ are often used for building complex applications.</p><p>By using a block quote within the list item for Java and C++, you can provide additional information about each language without disrupting the flow of the list. This can be a useful way to provide context or additional details for specific items in the list.</p>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you put block quotes within a table?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Yes, you can put block quotes within a table in Markdown. Here's an example:</p><table><thead><tr><th>Language</th><th>Purpose</th><th>Advantages</th></tr></thead><tbody><tr><td>Python</td><td>Web development</td><td>Easy to learn and use</td></tr><tr><td>JavaScript</td><td>Front-end web development</td><td>Widely supported, versatile</td></tr><tr><td>Java</td><td>Enterprise applications</td><td>Object-oriented, platform-independent</td></tr><tr><td>C++</td><td>High-performance applications</td><td>Fast, efficient</td></tr><tr><td>SQL</td><td>Database management</td><td>Powerful, widely used</td></tr><tr><td>Bash</td><td>Shell scripting</td><td>Flexible, built-in commands</td></tr><tr><td>HTML</td><td>Web page structure</td><td>Simple, widely used</td></tr><tr><td>CSS</td><td>Web page styling</td><td>Flexible, powerful</td></tr><tr><td>Ruby</td><td>Web development</td><td>Easy to read, expressive</td></tr><tr><td>Swift</td><td>iOS app development</td><td>Fast, modern</td></tr><tr><td>> Go</td><td>Backend web development</td><td>Fast, efficient</td></tr><tr><td>> PHP</td><td>Web development</td><td>Server-side scripting</td></tr></tbody></table><p>In this table, we have used block quotes to provide additional information for the "Go" and "PHP" languages. By using block quotes within the table cells, we can highlight specific features or advantages of each language without cluttering the table with too much text.</p>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you include bold, italic, bold and italic, strikethrough, and inline code in block quotes?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Yes, you can include bold, italic, bold and italic, strikethrough, and inline code in block quotes. Here's an example:</p><blockquote><p>Markdown is a <strong>lightweight</strong> markup language that allows you to easily format text with simple syntax. It's widely used for creating documents, web pages, and even books.</p><p>With Markdown, you can use symbols like asterisks and hashes to create headings, <strong>bold and italic</strong> text, and lists. You can also add links, images, and even <code>inline code</code> snippets with ease.</p><blockquote><p>Block quotes are another useful feature of Markdown. They allow you to quote text from another source, such as an article or book, and make it stand out from the rest of your text. To create a block quote, simply add a ">" symbol at the beginning of each line you want to quote.</p><p>Block quotes can also be nested, so you can quote text within a quote. This can be useful for citing multiple sources or adding commentary to a quote.</p></blockquote><p>Overall, Markdown is a versatile and easy-to-use markup language that can save you a lot of time and effort when creating documents and web content. <del>However, it's not suitable for all types of content, and</del> it's important to use the right tools for the job.</p></blockquote>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you print a block quote with unordered and ordered lists in it?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Yes, you can print a block quote with unordered and ordered lists in it. Here's an example:</p><blockquote><p>When it comes to staying healthy, there are many things you can do to take care of your body. Here are some tips to help you stay on track:</p><ul><li>Eat a balanced diet that includes plenty of fruits and vegetables.</li><li>Stay hydrated by drinking plenty of water throughout the day.</li><li>Exercise regularly to maintain a healthy weight and improve your overall fitness level.<ol><li>Aim for at least 30 minutes of moderate-intensity exercise, such as brisk walking or cycling, on most days of the week.</li><li>Consider adding strength training to your routine to build muscle and improve bone health.</li></ol></li><li>Get enough sleep each night to allow your body to rest and recharge.<ul><li>Aim for 7-8 hours of sleep per night, and try to establish a consistent sleep schedule.</li></ul></li><li>Avoid smoking and limit your alcohol intake to promote good overall health.<blockquote><p>"Drinking too much alcohol can increase your risk of developing a number of health problems, including liver disease, high blood pressure, and certain types of cancer." - National Institute on Alcohol Abuse and Alcoholism</p></blockquote></li></ul><p>By following these simple tips, you can take control of your health and live a happier, more fulfilling life.</p></blockquote>
+      </div>
+    </div>
+  </div>
+</div>

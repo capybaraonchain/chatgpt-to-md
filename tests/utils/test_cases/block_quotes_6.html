@@ -1,0 +1,16 @@
+<div class="conversation">
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you print a block quote with unordered and ordered lists in it, and also, add a nested block quote?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Sure, here's an example of a block quote with both unordered and ordered lists, along with a nested block quote:</p><blockquote><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla euismod consequat massa, eu venenatis ex condimentum vitae. Quisque ac velit vitae mi varius ullamcorper. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae;</p><ul><li>Vestibulum at eros a arcu faucibus viverra.</li><li>Morbi vel enim in urna bibendum molestie.<ol><li><p>Sed posuere elit nec massa sollicitudin ultrices.</p></li><li><p>Aenean condimentum est a libero tempor, at accumsan quam tincidunt.</p></li><li><p>Integer vitae velit nec leo tincidunt luctus.</p></li></ol></li></ul><blockquote><p>Nam sagittis bibendum purus id bibendum. Praesent euismod tincidunt felis, at feugiat elit placerat nec. Sed eleifend risus in orci pulvinar, vel rhoncus turpis faucibus. Donec at velit sed libero egestas tincidunt vitae ut augue.</p></blockquote></blockquote><p>In the above example, the outer block quote contains an unordered list with two items and an ordered list with three items. Inside the second item of the ordered list, there is a nested block quote with a paragraph of text and another unordered list.</p>
+      </div>
+    </div>
+  </div>
+</div>

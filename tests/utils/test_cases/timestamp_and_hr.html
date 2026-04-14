@@ -1,0 +1,18 @@
+<div class="conversation">
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap"><time datetime="2024-01-01T10:00:00Z">10:00 AM</time> Please include an hr example in the answer.</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Sure! Here is the first paragraph before the rule.</p>
+        <hr>
+        <p>This text comes after the horizontal rule.</p>
+      </div>
+    </div>
+  </div>
+</div>

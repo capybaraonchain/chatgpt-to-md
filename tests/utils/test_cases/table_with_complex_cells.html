@@ -1,0 +1,16 @@
+<div class="conversation">
+  <div data-message-author-role="user" class="min-h-8 text-message relative flex w-full flex-col">
+    <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+      <div class="user-message-bubble-color relative rounded-[18px] px-4 py-1.5 data-[multiline]:py-3 max-w-[var(--user-chat-width,70%)]">
+        <div class="whitespace-pre-wrap">Can you generate a table where some of the cells have bold texts, some have italic, some have inline code, some have hyperlinks, and some have strikethrough texts?</div>
+      </div>
+    </div>
+  </div>
+  <div data-message-author-role="assistant" class="min-h-8 text-message relative flex w-full flex-col" data-message-model-slug="gpt-4o">
+    <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+      <div class="markdown prose dark:prose-invert w-full break-words light markdown-new-styling">
+        <p>Yes, I can generate such a table for you. Here's an example:</p><table><thead><tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr></thead><tbody><tr><td><strong>Bold Text</strong></td><td><em>Italic Text</em></td><td><code>Inline Code</code></td></tr><tr><td><a href="https://example.com" target="_new">Link Text</a></td><td><del>Strikethrough Text</del></td><td>Normal Text</td></tr></tbody></table><p>In this table, the first row has bold text, italic text, and inline code. The second row has a hyperlink, strikethrough text, and normal text.</p>
+      </div>
+    </div>
+  </div>
+</div>
